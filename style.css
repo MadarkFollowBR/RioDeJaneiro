@@ -4,6 +4,10 @@ body {
     padding: 40px;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .container {
     max-width: 1120px;
     margin: 0 auto;
@@ -55,7 +59,7 @@ border-radius: 30px;
     width: 1120px;
     height: 350px;
     border-radius: 30px;
-    margin-top: 50px;
+    margin-top: 40px;
 }
 
 .descricao {
@@ -64,6 +68,7 @@ border-radius: 30px;
     color: #555;
     font-style: italic;
     max-width: 1000px;
+    text-align: center;
     
     
     margin-bottom: 90px;
@@ -83,9 +88,9 @@ border-radius: 30px;
     margin-bottom: 64px;
 }
 .Final{
-margin-top: 100px;
+margin-top: 150px;
     color: #222;
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 300;
     text-align: center;
 }
@@ -100,5 +105,7 @@ footer{
     text-align: center;
      font-size: 16px;
     font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
     
 }
